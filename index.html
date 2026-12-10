@@ -3,9 +3,36 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>FontFind — Preview and compare your fonts</title>
-    <meta name="description" content="Preview installed fonts, import font files, shortlist favourites and compare typography privately in your browser.">
+    <title>Free Installed Font Viewer & Font Comparison | FontFind</title>
+    <meta name="description" content="Preview and compare installed fonts online. Import TTF, OTF, WOFF and WOFF2 files, test custom text and shortlist fonts for your designs.">
+    <link rel="canonical" href="https://fontfind-pi.vercel.app/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="FontFind">
+    <meta property="og:title" content="Free Installed Font Viewer & Font Comparison | FontFind">
+    <meta property="og:description" content="Preview and compare installed fonts online. Import TTF, OTF, WOFF and WOFF2 files, test custom text and shortlist fonts for your designs.">
+    <meta property="og:url" content="https://fontfind-pi.vercel.app/">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Free Installed Font Viewer & Font Comparison | FontFind">
+    <meta name="twitter:description" content="Preview and compare installed fonts online. Import TTF, OTF, WOFF and WOFF2 files, test custom text and shortlist fonts for your designs.">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="style.css">
+    <script src="analytics.js" defer></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "FontFind",
+        "url": "https://fontfind-pi.vercel.app/",
+        "description": "Preview and compare installed fonts online. Import TTF, OTF, WOFF and WOFF2 files, test custom text and shortlist fonts for your designs.",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Web browser",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
     <script src="app.js" defer></script>
   </head>
   <body>
@@ -20,8 +47,8 @@
     <main>
       <section class="hero">
         <p class="eyebrow">YOUR TYPOGRAPHY WORKSPACE</p>
-        <h1>Find your perfect type.</h1>
-        <p>Explore, shortlist and compare your fonts. Free and private.</p>
+        <h1>Preview and compare your installed fonts.</h1>
+        <p>A free online font viewer for designers. Preview local fonts or import font files directly in your browser.</p>
         <div class="actions">
           <button id="load">Load installed fonts</button>
           <label class="button secondary">
@@ -89,11 +116,22 @@
         <h2>Can I preview Malayalam or Arabic fonts?</h2>
         <p>Yes, enter any Unicode text. Choose a font that supports your script. Unsupported characters may be rendered by a fallback font; this version does not verify glyph coverage.</p>
       </section>
+      <section class="info" id="resources">
+        <h2>Font preview guides</h2>
+        <p>Learn how to choose, preview and compare typefaces for your next design.</p>
+        <ul class="guide-links">
+          <li><a href="installed-font-viewer.html">View installed fonts in your browser</a></li>
+<li><a href="compare-fonts.html">Compare fonts online for your next design</a></li>
+<li><a href="font-file-viewer.html">Preview TTF, OTF, WOFF and WOFF2 font files</a></li>
+<li><a href="malayalam-font-preview.html">Malayalam font preview and comparison</a></li>
+<li><a href="arabic-font-preview.html">Arabic font preview and comparison</a></li>
+        </ul>
+      </section>
       <section id="privacy" class="info">
         <h2>Privacy</h2>
-        <p>Font files are processed in your browser, not uploaded. Favourite names are saved in local storage where available. Imported fonts must be loaded again after refreshing. No account or analytics is included.</p>
+        <p>Font files are processed in your browser, not uploaded. Favourite names are saved in local storage where available. Imported fonts must be loaded again after refreshing. No account is required. Optional audience analytics are explained in our <a href="privacy.html">privacy policy</a>; you can change your analytics preference at any time.</p>
       </section>
     </main>
-    <footer>FontFind · A free typography workspace</footer>
+    <footer>FontFind · A free typography workspace · <a href="privacy.html">Privacy policy</a> · <button type="button" class="text-button" data-analytics-settings hidden>Analytics preferences</button></footer>
   </body>
 </html>
