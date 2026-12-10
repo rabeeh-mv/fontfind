@@ -1,2 +1,100 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FontFind — Preview and compare your fonts</title><meta name="description" content="Preview installed fonts, import font files, shortlist favourites and compare typography privately in your browser."><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head><body><header><a class="brand" href="./">Aa / FontFind</a><nav><a href="#workspace">Explorer</a><a href="#guide">Guide</a><a href="#privacy">Privacy</a></nav></header><main><section class="hero"><p class="eyebrow">YOUR TYPOGRAPHY WORKSPACE</p><h1>Find your perfect type.</h1><p>Explore, shortlist and compare your fonts. Free and private.</p><div class="actions"><button id="load">Load installed fonts</button><label class="button secondary">Import fonts<input id="files" type="file" multiple accept=".ttf,.otf,.woff,.woff2" hidden></label></div><p id="status" role="status">Start with sample fonts or load your own. Installed font access requires a supported desktop browser.</p></section><section id="workspace"><div class="controls"><label>Preview text<textarea id="preview" rows="2">Make it meaningful.</textarea></label><div class="options"><label>Size <output id="sizeout">36px</output><input id="size" type="range" min="12" max="100" value="36"></label><label>Spacing<input id="spacing" type="range" min="-2" max="12" value="0" step=".5"></label><label>Text colour<input id="ink" type="color" value="#202020"></label><label>Background<input id="paper" type="color" value="#ffffff"></label><label>Preview layout<select id="layout"><option value="sample">Sample</option><option value="logo">Logo</option><option value="poster">Poster</option><option value="web">Website</option></select></label></div><div class="options"><label>Search fonts<input id="search" type="search" placeholder="Font name"></label><label>Show<select id="filter"><option value="all">All fonts</option><option value="saved">Favourites</option><option value="compare">Comparison</option></select></label><label>View<select id="view"><option value="grid">Grid</option><option value="list">List</option></select></label></div><p id="count" aria-live="polite"></p></div><div id="cards"></div></section><section id="guide" class="info"><h2>How to preview and compare fonts</h2><p>Load installed fonts using Chrome or Edge on a compatible desktop, or import your own TTF, OTF, WOFF or WOFF2 files. Enter your headline, logo text or paragraph. Save favourites using the heart and select Compare on cards to create a shortlist. Use the Show menu to view only your selected fonts.</p><h2>Can I preview Malayalam or Arabic fonts?</h2><p>Yes, enter any Unicode text. Choose a font that supports your script. Unsupported characters may be rendered by a fallback font; this version does not verify glyph coverage.</p></section><section id="privacy" class="info"><h2>Privacy</h2><p>Font files are processed in your browser, not uploaded. Favourite names are saved in local storage where available. Imported fonts must be loaded again after refreshing. No account or analytics is included.</p></section></main><footer>FontFind · A free typography workspace</footer></body></html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>
+      FontFind — Preview and compare your fonts
+    </title>
+    <meta name="description" content="Preview installed fonts, import font files, shortlist favourites and compare typography privately in your browser.">
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer>
+    </script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="./">Aa / FontFind</a>
+      <nav>
+        <a href="#workspace">Explorer</a><a href="#guide">Guide</a><a href="#privacy">Privacy</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <p class="eyebrow">YOUR TYPOGRAPHY WORKSPACE</p>
+        <h1>Find your perfect type.</h1>
+        <p>Explore, shortlist and compare your fonts. Free and private.</p>
+        <div class="actions">
+          <button id="load">Load installed fonts</button>
+          <label class="button secondary">
+            Import fonts
+            <input id="files" type="file" multiple accept=".ttf,.otf,.woff,.woff2" hidden>
+          </label>
+        </div>
+        <p id="status" role="status">Start with sample fonts or load your own. Installed font access requires a supported desktop browser.</p>
+      </section>
+      <section id="workspace">
+        <div class="controls">
+          <label>
+            Preview text<textarea id="preview" rows="2">Make it meaningful.</textarea>
+          </label>
+          <div class="options">
+            <label>
+              Size <output id="sizeout">36px</output>
+              <input id="size" type="range" min="12" max="100" value="36">
+            </label>
+            <label>
+              Spacing
+              <input id="spacing" type="range" min="-2" max="12" value="0" step=".5">
+            </label>
+            <label>
+              Text colour
+              <input id="ink" type="color" value="#202020">
+            </label>
+            <label>
+              Background
+              <input id="paper" type="color" value="#ffffff">
+            </label>
+            <label>
+              Preview layout
+              <select id="layout">
+                <option value="sample">Sample</option><option value="logo">Logo</option><option value="poster">Poster</option><option value="web">Website</option>
+              </select>
+            </label>
+          </div>
+          <div class="options">
+            <label>
+              Search fonts
+              <input id="search" type="search" placeholder="Font name">
+            </label>
+            <label>
+              Show
+              <select id="filter">
+                <option value="all">All fonts</option><option value="saved">Favourites</option><option value="compare">Comparison</option>
+              </select>
+            </label>
+            <label>
+              View
+              <select id="view">
+                <option value="grid">Grid</option><option value="list">List</option>
+              </select>
+            </label>
+          </div>
+          <p id="count" aria-live="polite"></p>
+        </div>
+        <div id="cards">
+        </div>
+      </section>
+      <section id="guide" class="info">
+        <h2>How to preview and compare fonts</h2>
+        <p>Load installed fonts using Chrome or Edge on a compatible desktop, or import your own TTF, OTF, WOFF or WOFF2 files. Enter your headline, logo text or paragraph. Save favourites using the heart and select Compare on cards to create a shortlist. Use the Show menu to view only your selected fonts.</p>
+        <h2>Can I preview Malayalam or Arabic fonts?</h2>
+        <p>Yes, enter any Unicode text. Choose a font that supports your script. Unsupported characters may be rendered by a fallback font; this version does not verify glyph coverage.</p>
+      </section>
+      <section id="privacy" class="info">
+        <h2>Privacy</h2>
+        <p>Font files are processed in your browser, not uploaded. Favourite names are saved in local storage where available. Imported fonts must be loaded again after refreshing. No account or analytics is included.</p>
+      </section>
+    </main>
+    <footer>FontFind · A free typography workspace</footer>
+  </body>
+</html>
